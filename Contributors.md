@@ -11,4 +11,4 @@ The Cellulo project exists thanks to a large sum of contributors, including prof
 * [Engineer Victor Borja](https://www.linkedin.com/in/vborja/)
 
 
-If by any chance you have contributed to the project and don't find yourself on the list, please, communicate it to the following address (TBD).
+If you have contributed to the project and don't find yourself on the list, please, communicate it to the following address (TBD).
