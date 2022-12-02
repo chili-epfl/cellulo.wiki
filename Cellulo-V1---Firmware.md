@@ -80,7 +80,6 @@ Note that the directory paths and file names are documented strictly in the conf
 =========================================
 
 If it is your first time working with Cellulo, you might need to install extra libraries libdots and qml-plugin.
-Follow the guide in: https://c4science.ch/w/chili-epfl/cellulo/cellulo-software/cellulo-installation-linux-android/
-
+Follow the guide in: https://github.com/chili-epfl/cellulo/wiki/Cellulo-V1---Installation-%5BLinux-&-Android%5D
 
 
