@@ -22,8 +22,11 @@
 <p>
 
 [Flashing Cellulo](https://github.com/chili-epfl/cellulo/wiki/Flashing-Cellulo)
-</details>
+</p>
+<p>
+
 [Mounting Cellulo](https://github.com/chili-epfl/cellulo/wiki/Mounting-Cellulo)
+</p>
 </details>
 
 <details><summary>Resources</summary>
