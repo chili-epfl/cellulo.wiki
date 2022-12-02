@@ -7,6 +7,7 @@
 
 [Linux & Android](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V1---Installation-%5BLinux-&-Android%5D)
 </p>
+</details>
 <p>
 
 [MacOS](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V1---Installation-%5BmacOS%5D)
@@ -21,13 +22,14 @@
 </p>
 <p>
 
+
 [Flashing Cellulo](https://github.com/chili-epfl/cellulo/wiki/Flashing-Cellulo)
 </p>
 <p>
 
 [Mounting Cellulo](https://github.com/chili-epfl/cellulo/wiki/Mounting-Cellulo)
 </p>
-</details>
+
 
 <details><summary>Resources</summary>
 
