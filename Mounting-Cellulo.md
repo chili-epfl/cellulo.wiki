@@ -1,1 +1,1 @@
-In the following videos, there is a showcase of how to [mount](https://github.com/chili-epfl/CelluloV1/blob/main/Media/cellulo_mount.mp4) and how to [unmount](https://github.com/chili-epfl/CelluloV1/blob/main/Media/Cellulo_demount.mp4) the Cellulos.
+In the following videos, there is a showcase of how to [mount](https://www.youtube.com/watch?v=_PMdLCInPVQ&ab_channel=CHILILAB) and how to [unmount](https://youtu.be/00v6_cjiTOA) the Cellulos.
