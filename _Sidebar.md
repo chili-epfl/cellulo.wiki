@@ -38,7 +38,7 @@
 
 [Libdots Pattern](https://github.com/chili-epfl/cellulo/wiki/Libdots-pattern)
 </details>
-
+</details>
 <details><summary>Cellulo V2</summary>
 
 [Main page](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2)
