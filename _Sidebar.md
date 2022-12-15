@@ -1,6 +1,8 @@
 
 <details><summary>Cellulo V1</summary>
 
+[Main page](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V1)
+
 [Firmware](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V1---Firmware)
 <details><summary>Installation</summary>
 <p>
@@ -38,5 +40,7 @@
 </details>
 
 <details><summary>Cellulo V2</summary>
+
+[Main page](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2)
 
 </details>
