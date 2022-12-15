@@ -23,11 +23,7 @@
 [Raspberry Pi](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V1---Installation-on-Raspberry-Pi)
 </p>
 </details>
-<p>
 
-
-[Flashing Cellulo](https://github.com/chili-epfl/cellulo/wiki/Flashing-Cellulo)
-</p>
 <p>
 
 [Mounting Cellulo](https://github.com/chili-epfl/cellulo/wiki/Mounting-Cellulo)
