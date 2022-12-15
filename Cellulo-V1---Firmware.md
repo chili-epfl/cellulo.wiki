@@ -3,6 +3,11 @@ Cellulo robot firmware
 
 This repository contains the Cellulo robot firmware and tools. A new Cellulo robot must first have its Bluetooth module configured. Then, the firmware must be built and flashed to the microcontroller.
 
+A short video on how to connect the Cellulos can be found in [youtube](https://www.youtube.com/watch?v=DZ354gbHiEY&list=PLaLxrfFbudewoUVnugxhKURoqaBubdqAc&index=5&ab_channel=CHILILAB)
+
+<a href="https://www.youtube.com/watch?v=_PMdLCInPVQ&ab_channel=CHILILAB"><img src="https://user-images.githubusercontent.com/30259634/207914929-0023d35d-dc7b-49a4-bc18-ae994d991efb.png" width="250" height="250"></a>
+
+
 
 Building and flashing the PIC32MZ firmware
 ==========================================
