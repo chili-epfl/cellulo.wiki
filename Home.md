@@ -22,9 +22,9 @@ Cellulo is a graspable robot that through autonomous and precise movement on top
 
 The Cellulo robot is a project started in 2013. And as such, it has come a long way, with iterative processes and improvements. The project is composed of two core versions. A legacy version, a.k.a. Version 1, has been running for a long time, however, many of the electronic parts that constitute the robot has been discontinued or are out of stock. A new iteration started in 2021. It is still under revision, with one stable prototype. 
 
-Robot [Version 1 github](https://github.com/chili-epfl/CelluloV1) [Wiki](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V1)
+Robot [Version 1 github](https://github.com/chili-epfl/CelluloV1). [Wiki](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V1)
 
-Robot [Version 2 github](https://github.com/chili-epfl/CelluloV2) [Wiki](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2)
+Robot [Version 2 github](https://github.com/chili-epfl/CelluloV2). [Wiki](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2)
 
 ## Unity SDK for activities development
 
@@ -34,7 +34,7 @@ An SDK tool to develop activities for Cellulo using Unity.
 
 ## Multi-platform User Application
 
-A multi-platform (iOS, Android, PC) application has been developed as a marketplace for the activities, as well as integrating data analytics from the user. It has been specifically tailored for elderly people users.
+A multi-platform (iOS, Android, PC) application has been developed as a marketplace for activities, as well as integrating data analytics from the user. It has been specifically tailored for elderly people users.
 
 [Cellulo Hub](https://github.com/Cellulo-Hub-Team/Hub)
 
