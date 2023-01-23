@@ -1,3 +1,5 @@
+The changes in the mechanics were mainly fueled by a need to improve the locomotion system as well as to introduce modularity while maintaining the design criteria defined in the main wiki of V2 (cost, scalability, usability, production...). The decisions taken and the results are detailed bellow.
+
 * [Locomotion](#locomotion)
   * [Magnet balls](#magnetballs)
   * [Omniwheels](#omnhiwheels)
