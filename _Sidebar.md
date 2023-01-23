@@ -38,5 +38,6 @@
 <details><summary>Cellulo V2</summary>
 
 [Main page](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2)
+[Mechanics](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2-Mechanics)
 
 </details>
