@@ -36,7 +36,7 @@ Version 1 of Cellulo provided many lessons about things that could be improved. 
 * Modularity
 * Aesthetics
 
-Those factors were the KPIs used during the new iteration. Details about the mechanics can be found in the [Wiki](!https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2-Mechanics) and the files in the [Git](https://github.com/chili-epfl/CelluloV2/tree/main/Mechanics) 
+Those factors were the KPIs used during the new iteration. Details about the mechanics can be found in the [Wiki](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2-Mechanics) and the files in the [Git](https://github.com/chili-epfl/CelluloV2/tree/main/Mechanics) 
 
 
 
