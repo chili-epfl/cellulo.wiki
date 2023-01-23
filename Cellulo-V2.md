@@ -21,8 +21,7 @@ The old Cellulo had two core flaws spotted; battery capacities, mainly caused fo
 A schematic of the V2 is displayed below.
 
 <p align="center">
-  <a href="url"><img src="https://user-images.githubusercontent.com/30259634/156397831-37004591-94e1-4843-bdff-60021197e6cc.png" align="center" height="200" width="200" ></a>
-
+  <a href="url"><img src="https://github.com/chili-epfl/CelluloV2/blob/614d37fcd87cc5d7110fd84945640ce23725eaef/Media/Cellulo%20V2%20Exploited%20view.png" align="center" height="700" width="400" ></a>
 
 
 ## Mechanics
