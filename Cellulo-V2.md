@@ -16,7 +16,11 @@ The strategy to achieve those goals is based on the following factors: Usability
 
 ## Lessons learned from the previous version.
 
-The old Cellulo had two core flaws spotted; battery capacities and locomotion maintenance. Additionally, it was learned that the users would appreciate having versatility in the way to interact with the robots, whether it is from a mechanical perspective or from the electronic one, which led us to the introduction of modularity. These flaws, as well as other lessons learned, are dissected in the following sections.
+The old Cellulo had two core flaws spotted; battery capacities, mainly caused for the lack of on/off buttons, and locomotion maintenance. Additionally, it was learned that the users would appreciate having versatility in the way to interact with the robots, whether it is from a mechanical perspective or from the electronic one, which led us to the introduction of modularity. These flaws, as well as other lessons learned, are dissected in the following sections.
+
+A schematic of the V2 is displayed below.
+
+
 
 ## Mechanics
 
