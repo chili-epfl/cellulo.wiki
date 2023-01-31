@@ -46,4 +46,9 @@
 <p>
 
 [Electronics](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2-Electronics)
+</p>
+<p>
+
+[Firmware](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2-Firmware)
+
 </details>
