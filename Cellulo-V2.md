@@ -9,6 +9,7 @@ The actual version of Cellulo (V2) is born from two core needs: Adapt the previo
 * [Mechanics](#mechanics)
 * [Electronics](#electronics)
 * [Firmware](#firmware)
+* [Next steps](#nextsteps)
 
 ## Motivation and goals
 Cellulo is a project born in 2013 as an educational tool and the digital and autonomous pen of the classrooms. After constant use by the researchers and users, it was possible to point out weaknesses in the design. Additionally, the advance in technology has opened new capabilities for the robot.
@@ -37,7 +38,13 @@ A schematic of the V2 is displayed below.
 
 ## Mechanics
 
-The design of the new mechanics was mainly driven by locomotion and modularity. Details about the mechanics can be found in the [Wiki](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2-Mechanics) and the files in the [Git](https://github.com/chili-epfl/CelluloV2/tree/main/Mechanics) 
+The design of the new mechanics was mainly driven by locomotion and modularity. The core changes are the following
+* Introduction of 3 modules; Main module with locomotion and core electronics, battery module, and User interface module. 
+* The connections between the modules are done mechanically through a rail and assisted by magnets to provide an additional feeling of connection plus robustness.
+* 2 Versions of locomotion are designed. Magnetic drive and Omniwheels.
+* Omniwheels are in-house designed and tested.
+
+Details about the mechanics can be found in the [Wiki](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2-Mechanics) and the files in the [Git](https://github.com/chili-epfl/CelluloV2/tree/main/Mechanics) 
 
 ## Electronics
 
@@ -48,6 +55,7 @@ The change in electronics was driven by the new technologies and parts accessibl
 Due to the limitations in electronic availability, the core MCU used was the same as the previous version, and hence, the firmware is really similar with some changes. The description of it is detailed in the [Wiki](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2-Firmware) and access to the code is in the [Git](https://github.com/chili-epfl/CelluloV2/tree/main/Firmware) repository.
 
 
+## Next Steps
 
 
 
