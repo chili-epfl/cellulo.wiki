@@ -48,7 +48,15 @@ Details about the mechanics can be found in the [Wiki](https://github.com/chili-
 
 ## Electronics
 
-The change in electronics was driven by the new technologies and parts accessible in the market, as well as to adequate to the new features that wanted to be implemented. However, during the development of the current version, a big shortage of electronic parts reduced the possibilities of development as well as delayed and rerouted the initial design. More details on the electronics in the [Wiki](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2-Electronics) and access to the files in the [Git](https://github.com/chili-epfl/CelluloV2/tree/main/Electronics). The wiki describes the lessons learned in the current development and a suggestion for future steps.
+The change in electronics was driven by the new technologies and parts accessible in the market, as well as to adequate to the new features that wanted to be implemented. However, during the development of the current version, a big shortage of electronic parts reduced the possibilities of development as well as delayed and rerouted the initial design. The core changes are the following:
+
+* Introduction of ESP32 as a communication module and an auxiliary MCU to control peripheries.
+* Introduction of modularity in the PCBs, Core PCB with MCUs camera and big components, driver PCB, battery PCB and finally when necessary, the UI electronics.
+* Use of Pogo connectors to connect the different modules.
+* Changes in components, especially in the battery management module.
+* New Led system and design, as well as touch sensors.
+
+More details on the electronics in the [Wiki](https://github.com/chili-epfl/cellulo/wiki/Cellulo-V2-Electronics) and access to the files in the [Git](https://github.com/chili-epfl/CelluloV2/tree/main/Electronics). The wiki describes the lessons learned in the current development and a suggestion for future steps.
 
 ## Firmware
 
