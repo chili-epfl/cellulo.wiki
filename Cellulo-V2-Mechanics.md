@@ -6,7 +6,7 @@ The changes in the mechanics were mainly fueled by a need to improve the locomot
   * [Omniwheels](#omnhiwheels)
 * [Chasis](#chasis)
   * [Locomotion Base](#locomotionbase)
-    * [Magnetic ball drive)(#magneticballdrive)
+    * [Magnetic ball drive](#magneticballdrive)
     * [Omniwheel](#omniwheels)
     * [Omniwheels 90º](#omniwheels90)
     * [Outside omniwheels](#outsideomniwheels)
@@ -84,5 +84,5 @@ It is required to do usability and likeability tests for the last designs with r
 
 The Omniwheels is believed by the author to be a better solution in all aspects, including costs, time and effort to produce and mount, robustness in the long term, and performance, however, it still requires some iteration, finding a better size with the new electronics and finding a supplier or a production system that guarantees the performance.
 
-Additionally, the motors could be improved, finding a better suited torque/rpm solution, specially for the 90º motors.
+Additionally, the motors could be improved, finding a better-suited torque/rpm solution, especially for the 90º motors.
 
